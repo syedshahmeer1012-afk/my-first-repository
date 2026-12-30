@@ -1,2 +1,3 @@
 Syed Shahmeer
 BS CS 1st Semester
+I am learning Git and Github
